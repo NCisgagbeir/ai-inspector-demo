@@ -1,0 +1,144 @@
+/* Mobile-friendly layout */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  background: #f9f9f9;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  padding: 1rem;
+}
+
+.controls {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.controls button {
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #0056b3;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.articles {
+  padding: 0 1rem;
+}
+
+.article {
+  background: white;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.article img {
+  width: 100%;         /* full width of container */
+  max-width: 400px;    /* max width for large images */
+  max-height: 300px;   /* optional: max height */
+  height: auto;        /* maintain aspect ratio */
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;   /* makes sure image fills the space nicely */
+}
+
+/* AI blur effect */
+.ai-blur-content {
+  filter: blur(12px);
+}
+
+.ai-warning {
+  position: absolute;
+  inset: 0;
+  background: rgba(200,200,200,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.article {
+  position: relative;
+}
+
+/* AI warning border for individual elements */
+/* Orange border for warning */
+.ai-warning-border {
+  border: 3px solid #ff9800;
+  border-radius: 8px;
+  padding: 4px;
+  margin: 6px 0; /* space between elements */
+  box-sizing: border-box;
+}
+
+/* Wrapper for images */
+.ai-img-wrapper {
+  position: relative;
+  display: inline-block;
+  overflow: hidden; /* ensures stamp stays inside image */
+  margin: 6px 0;
+}
+
+/* Stamp */
+.ai-stamp {
+  position: absolute;
+  bottom: 10px; /* inside the element */
+  right: 6px;
+  background: rgba(255,0,0,0.9);
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: sans-serif;
+  pointer-events: none;
+}
+
+
+.ai-text-wrapper {
+  position: relative;       /* for the stamp */
+  display: block;           /* full width, separate blocks */
+  margin: 6px 0;            /* spacing between stacked text */
+  padding: 2px 0;           /* optional padding */
+  box-sizing: border-box;
+}

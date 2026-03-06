@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Content Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI Content Demo</h1>
+<div class="controls">
+  <button onclick="setMode('normal')">Normal</button>
+  <button onclick="setMode('warn')">Warn AI Content</button>
+  <button onclick="setMode('blur')">Blur AI Content</button>
+  <button onclick="setMode('remove')">Remove AI Content</button>
+</div>
+  
+  <div class="articles" id="articles">
+    <!-- Example 1: Lost and Found -->
+    <div class="article" data-ai="true">
+      <p>Just found a tiny kitten hiding under my porch this morning. I think she might belong to someone nearby—she’s so tiny and scared. Can anyone help me find her family?</p>
+    </div>
+    <div class="article" data-ai="true">
+      <img src="images/ai-cat.jpg" alt="Lost kitten">
+    </div>
+    <!-- Example 2: Random Act of Kindness -->
+    <div class="article" data-ai="true">
+      <p>Went to grab coffee today and the person in front of me paid for my drink. Totally made my day and reminded me there’s still so much kindness around us!</p>
+    </div>
+    <div class="article" data-ai="true">
+      <img src="images/ai-coffee.png" alt="Coffee">
+    </div>
+
+
+    <div class="article" data-ai="false">
+      <p>Nem vagyok ra buszke, de nagyon régen ittam ennyit mint tegnap este. Tequila volt, 7-8 kör.
+
+En mára szörnyen rosszul vagyok, mar lassan 24 órája emelygek és olyan hasi diszkonfort erzesem van, hogy mar azon gondolkodtam hogy elmegyek orvoshoz.
+
+Ez normális hogy ennyire rossz a gyomrom másnaposan? Máskor is voltam mar, de akkor azert 1 nap alatt elmúlt, másnap estére mar nem szokott ennyire rossz lenni</p>
+    </div>
+
+    <div class="article" data-ai="false">
+      <p>Macron says €300 billion in European savings flown to the US every year will be invested in Europe from now on. All 27 EU states agreed to establish the S&I Union, a step toward the full Capital Market Union</p>
+    </div>
+
+    <div class="article" data-ai="false">
+      <p>Péter Magyar: No foreign head of state may threaten a Hungarian. EU leaders should cut ties with Ukraine until Zelensky apologizes</p>
+    </div>
+
+    <div class="article" data-ai="false">
+      <p>Spurs earned £690m worth of income last year, according to data from the Uefa European club finance and investment landscape report, putting them ninth overall in Europe.</p>
+    </div>
+
+    <div class="article" data-ai="false">
+      <p>Local villagers had just hacked away at one of the tallest, most beautiful trees she had ever known – a local species of evergreen known as a kadamba. </p>
+    </div>
+
+    <!-- Example 3: Unexpected Adventure -->
+    <div class="article" data-ai="true">
+      <p>Accidentally got on the wrong bus this morning and ended up in a part of the city I’ve never seen before. Ended up finding an amazing little bookstore tucked away in an alley. Sometimes mistakes are the best adventures!</p>
+    </div>
+
+    <!-- AI text articles -->
+    <div class="article" data-ai="true">
+      <p>Does anyone else feel like time moves faster the older you get? It’s strange how weeks feel like days now. I wonder if that’s just how memory works.</p>
+    </div>
+
+    <div class="article" data-ai="true">
+      <p>I’ve been thinking a lot about how small decisions change the direction of our lives. One random choice years ago can shape everything today. It’s kind of fascinating when you think about it.</p>
+    </div>
+
+    <div class="article" data-ai="true">
+      <p>Sometimes I realize how much of our daily routine runs on autopilot. You repeat the same patterns without even noticing. Makes me wonder how many habits we never consciously chose.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
